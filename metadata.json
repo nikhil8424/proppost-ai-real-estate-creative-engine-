@@ -1,0 +1,6 @@
+{
+  "name": "PropPost AI - Real Estate Creative Engine",
+  "description": "Photorealistic real-estate marketing visual generator and social ad creative studio for high-converting property campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
